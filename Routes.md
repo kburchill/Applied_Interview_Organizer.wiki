@@ -33,7 +33,7 @@
 
 ### /api/applications/<application_id>/interviews/ (GET) - Get active interviews associated with application.
 
-### /api/users/<user_id>/interviews/ (GET) - Get active interviews associated with user.
+### /api/interviews/ (GET) - Get active interviews associated with user.
 
 ### /api/interviews/ (POST) - Create an interview.
 
