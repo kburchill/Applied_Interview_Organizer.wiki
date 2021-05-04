@@ -23,7 +23,7 @@
 
 ### /api/users/<user_id>/ (PATCH) - Update a user profile.
 
-### /api/users/<user_id>/applications/ (GET) - Get applications associated with user.
+### /api/applications/ (GET) - Get applications associated with user.
 
 ### /api/applications/ (POST) - Create an application.
 
