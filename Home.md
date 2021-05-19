@@ -11,3 +11,5 @@
 [Routes](https://github.com/kburchill/Applied_Interview_Organizer/wiki/Routes)
 
 [Schema](https://github.com/kburchill/Applied_Interview_Organizer/wiki/Schema)
+
+[Wire Frames](https://github.com/kburchill/Applied_Interview_Organizer/wiki/Wireframes)
